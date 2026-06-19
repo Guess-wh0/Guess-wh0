@@ -90,7 +90,7 @@ Exploring distributed systems, observability, and edge-first architectures.
 - Built **event-driven systems** using Kafka and background processing  
 - Mentored **10+ engineers**, improving delivery quality and onboarding speed  
 - Delivered backend systems across **e-commerce, POS, and analytics domains**
-
+<!-- 
 ---
 
 ## 📊 GitHub
@@ -102,7 +102,7 @@ Exploring distributed systems, observability, and edge-first architectures.
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Guess-wh0&theme=default&hide_border=true" />
 </p>
-
+-->
 ---
 
 ## 🧪 Selected Work
